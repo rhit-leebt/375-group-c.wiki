@@ -1,4 +1,3 @@
-# Feature List
 ## 3/11 Brainstorm:
 * Support for “pass-and-play” mode of play
   * The game currently generates one window for each player. The windows are meant to be displayed on their own monitor so other players cannot “peek”. If only one monitor is available, the system should allow some mechanism to automatically switch windows when a player’s turn ends so they can pass the monitor to the other player.
